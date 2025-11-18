@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elementos de bloque HTML5 - Práctica 6 Soluciones</title>
+  <style>
+    /* ====== Estilos base ====== */
+    body {
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f6f8;
+      color: #222;
+    }
+
+    /* IEC - RETO */
+    body {
+      border: 10px solid #FFD700;
+    }
+
+    /* ====== Cabecera ====== */
+    header {
+      background-color: #0d3b66;
+      color: white;
+      text-align: center;
+      padding: 20px 10px;
+    }
+
+    header img {
+      height: 80px;
+      vertical-align: middle;
+    }
+
+    /* IEC - sol8 */
+    header img {
+      height: 120px;
+    }
+
+    header h1 {
+      display: inline-block;
+      margin-left: 10px;
+      font-size: 1.8rem;
+    }
+
+    /* IEC - sol4 */
+    header h1 {
+      font-size: 2.8em;
+      color: #FFD700;
+    }
+
+    /* ====== Navegación ====== */
+    nav {
+      background-color: #145da0;
+      text-align: center;
+      padding: 8px 0;
+    }
+
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav li {
+      display: inline-block;
+      margin: 0 10px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      padding: 6px 10px;
+      border-radius: 4px;
+      transition: background-color 0.2s;
+    }
+
+    /* IEC - sol3 */
+    nav a {
+      font-size: 1.7em;
+    }
+
+    nav a:hover {
+      background-color: #f4f6f8;
+      color: #0d3b66;
+    }
+
+    /* IEC - sol7 */
+    nav a:hover {
+      background-color: #FFD700;
+    }
+
+    /* ====== Contenido principal ====== */
+    main {
+      width: 90%;
+      max-width: 1100px;
+      margin: 20px auto;
+    }
+
+    /* IEC - RETO */
+    main {
+      box-shadow: 0px 0px 15px 10px rgba(13,59,102,0.6);
+    }
+
+    /* ====== Secciones ====== */
+    section {
+      background-color: white;
+      margin-bottom: 25px;
+      padding: 20px;
+      border-radius: 6px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    section header h2 {
+      color: #0d3b66;
+      margin-bottom: 5px;
+    }
+
+    /* IEC - sol1 */
+    section header h2 {
+      display: block;
+    }
+
+    section header h3 {
+      color: #666;
+      font-weight: normal;
+      margin-top: 0;
+    }
+
+    /* IEC - sol2 */
+    section header h3 {
+      color: LightGray;
+    }
+
+    /* IEC - sol10 */
+    .sol10 {
+      background-color: #74750D;
+    }
+
+    /* ====== Artículos ====== */
+    article {
+      margin-top: 20px;
+      border-top: 2px solid #e0e0e0;
+      padding-top: 15px;
+    }
+
+    article h3 {
+      color: #145da0;
+      margin-bottom: 10px;
+    }
+
+    article img {
+      width: 100%;
+      max-width: 500px;
+      border-radius: 6px;
+      display: block;
+      margin: 10px auto;
+    }
+
+    /* DCS - sol5 */
+    article img {
+      background-color: white;
+      padding: 10px;
+      margin: 15px auto;
+      border-radius: 10px;
+    }
+
+    /* DCS - sol6 */
+    article img {
+      box-shadow: 0px 0px 30px 20px rgba(13,59,102,0.6);
+    }
+
+    article p {
+      text-align: justify;
+      line-height: 1.5;
+    }
+
+    /* ====== Pie de página ====== */
+    footer {
+      background-color: #0d3b66;
+      color: white;
+      text-align: center;
+      padding: 15px 10px;
+      margin-top: 40px;
+      font-size: 0.9rem;
+      line-height: 1.4;
+    }
+
+    /* ====== Extras ====== */
+    em {
+      color: #0077b6;
+    }
+
+    /* DCS - sol9 */
+    em {
+      color: #0d3b66;
+      background-color: #FFD700;
+    }
+
+    strong {
+      color: #ff6b35;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <figure>
+      <img src="img/logo.png" alt="Logo del IES Saladillo">
+    </figure>
+    <h1>DAM 1 – IES Saladillo</h1>
+  </header>
+
+
+  <nav>
+    <ul>
+      <li><a href="#sec1">Menú 1</a></li>
+      <li><a href="#sec2">Menú 2</a></li>
+      <li><a href="#sec3">Menú 3</a></li>
+      <li><a href="#sec4">Menú 4</a></li>
+      <li><a href="#sec5">Menú 5</a></li>
+    </ul>
+  </nav>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main id="contenido">
+
+    <!-- SECCIÓN 1 -->
+    <section id="sec1">
+      <header>
+        <h2>Título del contenido de Menú 1</h2>
+        <h3>Lorem Ipsum</h3>
+      </header>
+
+      <article id="art1">
+        <figure>
+          <img src="img/art1.jpeg" alt="Imagen ilustrativa del artículo 1">
+        </figure>
+        <h3>Título del artículo 1</h3>
+        <hr>
+        <p>
+          El texto estándar de <em>Lorem Ipsum</em> ha sido utilizado desde el siglo XVI. 
+          <strong>Cicerón</strong> fue uno de los primeros autores en emplearlo, 
+          y su uso se ha mantenido en la industria editorial y de diseño gráfico.
+        </p>
+        <p>
+          A pesar de las muchas variaciones disponibles, la mayoría sufrió alteraciones 
+          o añadidos humorísticos que no siempre resultan coherentes con el texto original.
+        </p>
+      </article>
+
+      <article id="art2">
+        <figure>
+          <img src="img/art2.avif" alt="Imagen ilustrativa del artículo 2">
+        </figure>
+        <h3>Título del artículo 2</h3>
+        <hr>
+        <p>
+          Este pasaje ha sobrevivido durante siglos gracias a su estructura equilibrada y apariencia natural. 
+          Muchos diseñadores utilizan <em>Lorem Ipsum</em> para mostrar cómo se comporta un texto 
+          <strong>dentro de un diseño real</strong>.
+        </p>
+        <p>
+          Su objetivo es simular un contenido legible sin distraer al lector, 
+          centrando la atención en los aspectos visuales del diseño.
+        </p>
+      </article>
+    </section>
+
+    <!-- SECCIÓN 2 -->
+    <!-- IEC - sol10 -->
+    <section id="sec2" class="sol10">
+      <header>
+        <h2>Título del contenido de Menú 2</h2>
+        <h3>Lorem Ipsum</h3>
+      </header>
+
+      <article id="art3">
+        <figure>
+          <img src="img/art3.jpg" alt="Imagen ilustrativa del artículo 3">
+        </figure>
+        <h3>Título del artículo 3</h3>
+        <hr>
+        <p>
+          El texto de prueba <strong>Lorem Ipsum</strong> se ha convertido en un estándar 
+          cuando se requiere un bloque de texto genérico y visualmente neutro.
+        </p>
+        <p>
+          Su uso permite apreciar la distribución de los elementos gráficos en un sitio web 
+          o en un documento impreso sin el sesgo del contenido real.
+        </p>
+      </article>
+
+      <article id="art4">
+        <figure>
+          <img src="img/art4.jpg" alt="Imagen ilustrativa del artículo 4">
+        </figure>
+        <h3>Título del artículo 4</h3>
+        <hr>
+        <p>
+          Los diseñadores utilizan <em>Lorem Ipsum</em> porque su composición en palabras 
+          <strong>simula el flujo natural del idioma</strong> sin tener un significado específico.
+        </p>
+        <p>
+          De esta manera, pueden evaluar márgenes, sangrías y espacios de línea sin distracciones textuales.
+        </p>
+      </article>
+
+      <article id="art5">
+        <figure>
+          <img src="img/art5.jpeg" alt="Imagen ilustrativa del artículo 5">
+        </figure>
+        <h3>Título del artículo 5</h3>
+        <hr>
+        <p>
+          Aunque se basa en textos clásicos, el contenido de <em>Lorem Ipsum</em> 
+          ha sido modificado para evitar fragmentos reconocibles del latín original.
+        </p>
+        <p>
+          Gracias a ello, sigue siendo una herramienta útil y <strong>atemporal</strong> 
+          para maquetadores y desarrolladores web.
+        </p>
+      </article>
+    </section>
+
+    <!-- SECCIÓN 3 -->
+    <section id="sec3">
+      <header>
+        <h2>Título del contenido de Menú 3</h2>
+        <h3>Lorem Ipsum</h3>
+      </header>
+      <article id="art6">
+        <figure>
+          <img src="img/art6.jpeg" alt="Imagen ilustrativa del artículo 6">
+        </figure>
+        <h3>Título del artículo 6</h3>
+        <hr>
+        <p>
+          <em>Lorem Ipsum</em> no solo se utiliza en la web, también es común en la edición 
+          <strong>de revistas y publicaciones impresas</strong>.
+        </p>
+        <p>
+          Su neutralidad lo hace ideal para previsualizar el formato de textos en múltiples idiomas.
+        </p>
+      </article>
+    </section>
+
+    <!-- SECCIÓN 4 -->
+    <!-- IEC - sol10 -->
+    <section id="sec4" class="sol10">
+      <header>
+        <h2>Título del contenido de Menú 4</h2>
+        <h3>Lorem Ipsum</h3>
+      </header>
+      <article id="art7">
+        <figure>
+          <img src="img/art7.png" alt="Imagen ilustrativa del artículo 7">
+        </figure>
+        <h3>Título del artículo 7</h3>
+        <hr>
+        <p>
+          La adopción de <strong>etiquetas semánticas</strong> en HTML5 favorece la estructura lógica de los contenidos.
+        </p>
+        <p>
+          El uso de secciones, artículos y cabeceras mejora la accesibilidad y la comprensión del documento.
+        </p>
+      </article>
+    </section>
+
+    <!-- SECCIÓN 5 -->
+    <section id="sec5">
+      <header>
+        <h2>Título del contenido de Menú 5</h2>
+        <h3>Lorem Ipsum</h3>
+      </header>
+      <article id="art8">
+        <figure>
+          <img src="img/art8.png" alt="Imagen ilustrativa del artículo 8">
+        </figure>
+        <h3>Título del artículo 8</h3>
+        <hr>
+        <p>
+          En HTML5, las etiquetas semánticas como <em>&lt;header&gt;</em>, <em>&lt;nav&gt;</em>, 
+          <em>&lt;main&gt;</em> y <em>&lt;footer&gt;</em> permiten una organización más clara del contenido.
+        </p>
+        <p>
+          Esta estructura mejora la experiencia del usuario y facilita la indexación por parte de los motores de búsqueda.
+        </p>
+      </article>
+    <article id="art9">
+        <figure>
+            <img src="img/art9.png" alt="Imagen del artículo 9">
+        </figure>
+        <h3>Título del artículo 9</h3>
+        <hr>
+        <p>El pie de página es un elemento esencial en documentos bien estructurados.</p>
+        <p>Permite añadir información de <strong>contacto</strong>, derechos de autor o enlaces útiles <em>adicionales</em>.</p>
+    </article>
+
+    <article id="art10">
+        <figure>
+            <img src="img/art10.jpeg" alt="Imagen del artículo 10">
+        </figure>
+        <h3>Título del artículo 10</h3>
+        <hr>
+        <p>Al finalizar una página, el usuario agradece un cierre informativo y <strong>ordenado</strong>.</p>
+        <p>El uso de un footer semántico ayuda a completar el diseño de forma <em>coherente</em>.</p>
+    </article>
+</section>
+
+</main>
+
+<footer>
+    <h5>
+        © 2025. DAM1 IES Saladillo.<br>
+        Avda. C. Duque de Rivas, s/n, 11207 Algeciras, Cádiz (España).
+    </h5>
+</footer>
+
+</body>
+</html>
